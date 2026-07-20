@@ -12,11 +12,11 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "base"
-  "parsexp"
-  "ppx_js_style"
-  "stdio"
-  "dune"         {>= "3.17.0"}
+  "base" {>= "v0.18~" & < "v0.19~"}
+  "parsexp" {>= "v0.18~" & < "v0.19~"}
+  "ppx_js_style" {>= "v0.18~" & < "v0.19~"}
+  "stdio" {>= "v0.18~" & < "v0.19~"}
+  "dune" {>= "3.17.0"}
 ]
 available: arch != "x86_32"
 synopsis: "S-expression parsing library (IO functions)"
